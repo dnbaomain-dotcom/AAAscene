@@ -1,6 +1,7 @@
 // Type declarations for GLSL shader imports
 // Allows TypeScript to understand .vert and .frag imports via vite-plugin-glsl
 
+declare module '*.css';
 declare module '*.vert' {
   const shader: string;
   export default shader;
